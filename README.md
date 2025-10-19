@@ -1,4 +1,5 @@
-# hot1Commit 1 line git add README.md git commit -m Commit 1
+# hot1
+Commit 1 line git add README.md git commit -m Commit 1
 Commit 2 line git add README.md git commit -m Commit 2
 Commit 3 line git add README.md git commit -m Commit 3
 Commit 4 line git add README.md git commit -m Commit 4
